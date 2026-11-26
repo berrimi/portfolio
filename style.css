@@ -449,8 +449,12 @@ section {
 
 /* Contact */
 .contact-content {
-    max-width: 600px;
+    max-width: 700px;
     margin: 0 auto;
+    padding: 32px;
+    background: var(--bg);
+    border: 1px solid var(--focus);
+    border-radius: 12px;
     text-align: center;
 }
 
@@ -460,8 +464,32 @@ section {
     margin-bottom: 24px;
 }
 
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.contact-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border: 1px solid var(--focus);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.contact-links a:hover {
+    background: var(--surface);
+}
+
 .contact-form {
-    margin-top: 32px;
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -491,14 +519,24 @@ input, textarea {
     min-height: 44px;
 }
 
+input::placeholder, textarea::placeholder {
+    color: var(--muted);
+}
+
 input:focus, textarea:focus {
     outline: none;
     border-color: var(--muted);
+    box-shadow: 0 0 0 3px var(--focus);
 }
 
 textarea {
     resize: vertical;
     min-height: 120px;
+}
+
+.contact-form .btn {
+    align-self: center;
+    min-width: 180px;
 }
 
 .form-status {
@@ -593,6 +631,10 @@ footer {
 
     .section-title {
         font-size: 28px;
+    }
+
+    .contact-content {
+        padding: 24px;
     }
 
     section {

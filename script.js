@@ -85,19 +85,22 @@ const structuredData = {
     "jobTitle": "Software Engineer",
     "url": "https://berrimi.github.io/portfolio/",
     "sameAs": [
-        "https://github.com/berrimi"
+        "https://github.com/berrimi",
+        "https://www.linkedin.com/in/outmane-berrimi"
     ],
     "alumniOf": {
         "@type": "EducationalOrganization",
         "name": "ISGA Fès"
     },
     "knowsAbout": [
-        "Python",
+        "Java",
         "JavaScript",
         "PHP",
+        "Python",
+        "SQL",
         "Laravel",
         "React",
-        "Web Development"
+        "REST APIs"
     ]
 };
 
