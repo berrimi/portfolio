@@ -70,6 +70,13 @@ if (contactForm) {
     });
 }
 
+// Resume language dialog
+const resumeDialog = document.getElementById('resumeDialog');
+document.querySelectorAll('[data-resume-dialog]').forEach(button => {
+    button.addEventListener('click', () => resumeDialog.showModal());
+});
+resumeDialog.querySelector('.dialog-close').addEventListener('click', () => resumeDialog.close());
+
 // Add structured data for SEO
 const structuredData = {
     "@context": "https://schema.org",

@@ -9,10 +9,7 @@
     <meta name="description"
         content="Fifth-year Software Engineering student building pragmatic tools with Python, Laravel, and React.">
 
-    <!-- Favicon -->
-    <link rel="icon" href="/favicon.ico">
-
-    <!-- tab icon -->
+    <!-- Tab icon -->
     <link rel="icon" type="image/x-icon" href="public/icons/portfolio.ico">
 
     <!-- Open Graph / Social -->
@@ -58,7 +55,7 @@
                     <li><a href="#experience">Experience</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
-                <a href="public/cv/resume.pdf" class="btn" download>Download Resume</a>
+                <button type="button" class="btn" data-resume-dialog>View / Download Resume</button>
             </nav>
         </div>
     </header>
@@ -74,8 +71,8 @@
                 <p class="hero-subtitle">Fifth-year Software Engineering student at ISGA Fès. I build pragmatic web
                     tools and desktop utilities using Python, Laravel, and React.</p>
                 <div class="hero-cta">
-                    <a href="public/cv/resume.pdf" class="btn" download>Download Resume <i
-                            class="fa-solid fa-arrow-right icon-space"></i></a>
+                    <button type="button" class="btn" data-resume-dialog>View / Download Resume <i
+                            class="fa-solid fa-arrow-right icon-space"></i></button>
                     <a href="#projects" class="btn btn-ghost">View Projects</a>
                 </div>
             </div>
@@ -125,73 +122,78 @@
             <div class="container">
                 <h2 class="section-title">Projects</h2>
                 <div class="projects-grid">
-                    <!-- Project 1: Tarjimly -->
+                    <!-- Project 1: Car rental management (SCAYF IT) -->
                     <article class="project-card">
-                        <div class="project-image" aria-label="Tarjimly - Real-time Arabic Transliteration">
-                            <span style="font-size: 64px;">ع</span>
+                        <div class="project-gallery">
+                            <a href="public/projects/car-rental-dashboard.png" target="_blank" rel="noopener noreferrer">
+                                <img src="public/projects/car-rental-dashboard.png"
+                                    alt="Car rental dashboard with revenue, expenses and key indicators"
+                                    loading="lazy">
+                            </a>
+                            <a href="public/projects/car-rental-contracts.png" target="_blank" rel="noopener noreferrer">
+                                <img src="public/projects/car-rental-contracts.png"
+                                    alt="Contract list with vehicles, clients, dates and statuses" loading="lazy">
+                            </a>
+                            <a href="public/projects/car-rental-vehicles.png" target="_blank" rel="noopener noreferrer">
+                                <img src="public/projects/car-rental-vehicles.png"
+                                    alt="Vehicle fleet list with brands, plates and availability" loading="lazy">
+                            </a>
                         </div>
                         <div class="project-content">
-                            <h3 class="project-title">Tarjimly — Real-time Arabic Transliteration</h3>
-                            <p class="project-description">A desktop app that converts Latin-script Arabic
-                                transliteration into Arabic script in real-time. Features hotkeys, system tray
-                                integration, and a compact UI built with ttkbootstrap. Useful for writers, translators,
-                                and anyone typing Arabic using a Latin keyboard.</p>
+                            <h3 class="project-title">Car Rental Management System — SCAYF IT</h3>
+                            <p class="project-description">A Laravel application built during a two-month internship
+                                to run a car rental agency end to end: clients and vehicle fleet, contracts and returns,
+                                reservations, insurance, maintenance and expenses, with a financial dashboard on top.
+                                Laravel Breeze handles authentication, Spatie Roles &amp; Permissions handles access
+                                control, and Blade with Tailwind CSS provides a responsive interface backed by MySQL.</p>
                             <div class="project-stack">
-                                <span class="stack-tag">Python</span>
-                                <span class="stack-tag">Tkinter</span>
-                                <span class="stack-tag">ttkbootstrap</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/berrimi/tarjimly" target="_blank"
-                                    rel="noopener noreferrer">View code <i
-                                        class="fa-solid fa-arrow-right icon-space"></i></a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 2: Vehicle Insurance -->
-                    <article class="project-card">
-                        <div class="project-image" aria-label="Vehicle Insurance Management System">
-                            <span style="font-size: 64px;"><i class="fa-solid fa-car-side"></i></span>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Vehicle Insurance Management System</h3>
-                            <p class="project-description">A Laravel-based system to manage vehicle insurance policies,
-                                automatic period calculation, and client forms. Built with Laravel and Tailwind CSS;
-                                includes forms with automatic date period calculation, role-based access (Spatie), and
-                                authentication with Laravel Breeze.</p>
-                            <div class="project-stack">
-                                <span class="stack-tag">PHP</span>
                                 <span class="stack-tag">Laravel</span>
+                                <span class="stack-tag">PHP</span>
+                                <span class="stack-tag">MySQL</span>
+                                <span class="stack-tag">Blade</span>
                                 <span class="stack-tag">Tailwind CSS</span>
+                                <span class="stack-tag">Breeze</span>
                                 <span class="stack-tag">Spatie</span>
                             </div>
-                            <div class="project-links">
-                                <a href="https://github.com/berrimi/vehicle-insurance" target="_blank"
-                                    rel="noopener noreferrer">View code <i class="fa-solid fa-arrow-right"></i></a>
-                            </div>
                         </div>
                     </article>
 
-                    <!-- Project 3: Collaborative App -->
+                    <!-- Project 2: Rainbow Connector (GiantLink) -->
                     <article class="project-card">
-                        <div class="project-image" aria-label="Collaborative App - University Project">
-                            <span style="font-size: 64px;"><i class="fa-solid fa-person"></i></span>
+                        <div class="project-gallery">
+                            <a href="public/projects/rainbow-jalios-integration.png" target="_blank"
+                                rel="noopener noreferrer">
+                                <img src="public/projects/rainbow-jalios-integration.png"
+                                    alt="Rainbow contacts and call controls inside the Jalios intranet interface"
+                                    loading="lazy">
+                            </a>
+                            <a href="public/projects/rainbow-decline-message.png" target="_blank"
+                                rel="noopener noreferrer">
+                                <img src="public/projects/rainbow-decline-message.png"
+                                    alt="Incoming call screen with the decline-with-message selector" loading="lazy">
+                            </a>
+                            <a href="public/projects/rainbow-jcall-conference.png" target="_blank"
+                                rel="noopener noreferrer">
+                                <img src="public/projects/rainbow-jcall-conference.png"
+                                    alt="JCall video conference powered by Rainbow" loading="lazy">
+                            </a>
                         </div>
                         <div class="project-content">
-                            <h3 class="project-title">Collaborative App — University Project</h3>
-                            <p class="project-description">A group project combining student management and task
-                                collaboration features. Integrates task assignment, file sharing, and role-based
-                                permissions with a clean component library and REST APIs supporting the single-page
-                                frontend.</p>
+                            <h3 class="project-title">Rainbow Connector — GiantLink</h3>
+                            <p class="project-description">End-of-studies internship on the Java plugin that brings
+                                Rainbow voice, video and messaging into the Jalios JCMS intranet. Split a 2,500-line
+                                JavaScript topbar into nine modules, moved token persistence to the database so
+                                sessions survive a server restart, and shipped call decline with a message, a masked
+                                DTMF keypad, blind call transfer and Rainbow-backed JCall conferences. Also removed a
+                                client-side OAuth secret, hardened JSON and HTML handling, and added a GitLab CI
+                                packaging pipeline — 88 commits across 26 functional areas.</p>
                             <div class="project-stack">
-                                <span class="stack-tag">Laravel</span>
-                                <span class="stack-tag">React</span>
-                                <span class="stack-tag">Tailwind CSS</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/berrimi/collab-app" target="_blank"
-                                    rel="noopener noreferrer">View code <i class="fa-solid fa-arrow-right"></i></a>
+                                <span class="stack-tag">Java</span>
+                                <span class="stack-tag">JavaScript</span>
+                                <span class="stack-tag">JSP</span>
+                                <span class="stack-tag">Jalios JCMS</span>
+                                <span class="stack-tag">Rainbow SDK</span>
+                                <span class="stack-tag">GitLab CI</span>
                             </div>
                         </div>
                     </article>
@@ -205,6 +207,14 @@
                 <h2 class="section-title">Experience</h2>
                 <div class="experience-list">
                     <article class="experience-item">
+                        <h3 class="experience-title">End-of-studies internship — GiantLink Technologies</h3>
+                        <p class="experience-meta">Rainbow Connector · 2026</p>
+                        <p class="experience-description">Evolutionary maintenance of the Java plugin integrating
+                            Rainbow unified communications into Jalios JCMS: frontend modularisation, persistent
+                            authentication, new call features, JCall conferencing and a GitLab CI pipeline.</p>
+                    </article>
+
+                    <article class="experience-item">
                         <h3 class="experience-title">Internship — Alstom</h3>
                         <p class="experience-meta">Supervisor: Souad EL JAMALI</p>
                         <p class="experience-description">Worked on internal tooling and data processing tasks.
@@ -214,10 +224,10 @@
 
                     <article class="experience-item">
                         <h3 class="experience-title">Internship — Scayf IT, Fès</h3>
-                        <p class="experience-meta">Software Development Internship</p>
-                        <p class="experience-description">Software development internship focused on Laravel, Spatie
-                            roles & permissions, Tailwind CSS, and Laravel Breeze for authentication and scaffolding.
-                        </p>
+                        <p class="experience-meta">Software Development Internship · July – September 2025</p>
+                        <p class="experience-description">Built a car rental management application with Laravel,
+                            MySQL, Tailwind CSS and Blade, using Laravel Breeze for authentication and Spatie roles
+                            &amp; permissions for access control.</p>
                     </article>
 
                     <article class="experience-item">
@@ -275,6 +285,23 @@
             <p class="copyright">&copy; 2025 BERRIMI Outmane. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- Resume language dialog -->
+    <dialog id="resumeDialog" aria-labelledby="resumeDialogTitle">
+        <div class="dialog-header">
+            <h2 id="resumeDialogTitle">View / Download Resume</h2>
+            <button type="button" class="dialog-close" aria-label="Close dialog">&times;</button>
+        </div>
+        <p class="dialog-intro">Choose a version. Both open in Google Drive.</p>
+        <div class="resume-options">
+            <a class="btn" href="https://drive.google.com/file/d/1Fg3WbbjeDr6uTWd791pFTBOKkRvvosWI/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer">English <i
+                    class="fa-solid fa-arrow-up-right-from-square icon-space"></i></a>
+            <a class="btn" href="https://drive.google.com/file/d/1PSXA9R2P4MUbAHXXBL30Bdm7GSG-bdi_/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer">Français <i
+                    class="fa-solid fa-arrow-up-right-from-square icon-space"></i></a>
+        </div>
+    </dialog>
 </body>
 
 </html>
